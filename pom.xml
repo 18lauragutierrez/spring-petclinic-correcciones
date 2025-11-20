@@ -15,7 +15,7 @@
 
   <name>petclinic</name>
 
-  <properties>
+<properties>
 
     <!-- Generic properties -->
     <java.version>25</java.version>
@@ -39,7 +39,13 @@
     <nohttp-checkstyle.version>0.0.11</nohttp-checkstyle.version>
     <nullaway.version>0.12.10</nullaway.version>
     <spring-format.version>0.0.47</spring-format.version>
-  </properties>
+
+    <!-- SonarQube properties -->
+    <sonar.projectKey>demo-spring-quality</sonar.projectKey>
+    <sonar.host.url>http://localhost:9000</sonar.host.url>
+
+</properties>
+
 
   <dependencies>
     <!-- Spring and Spring Boot dependencies -->
